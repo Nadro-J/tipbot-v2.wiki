@@ -6,7 +6,7 @@ Welcome to the tipbot-v2-discord wiki!
 ***
 
 ### **$withdraw**
-> arguments: {address} {amount}
+> arguments: {address} {amount}  
 ![](https://i.imgur.com/6gXho6E.png)
 
 ***
@@ -27,19 +27,19 @@ Welcome to the tipbot-v2-discord wiki!
 ***
 
 ### **$soak**
-arguments {amount}
+arguments {amount}  
 ![](https://i.imgur.com/4Fa732z.png)
 
 ***
 
 ### **$rain**
-arguments: {amount}
+arguments: {amount}  
 ![](https://i.imgur.com/RBG0r7m.png)
 
 ***
 
 ### **$tip**
-> arguments: {amount} {user}
+> arguments: {amount} {user}  
 ![](https://i.imgur.com/BrTJn42.png)
 
 ***
